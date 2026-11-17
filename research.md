@@ -7,10 +7,10 @@ permalink: /research/
 <div class="container-fluid p-0 research">
     <div class="row">
         <div class="col-md-10">
-            <span class="research-type">POSTER</span>
-            <span class="research-date">2026-05-17</span>
+            <span class="research-type">ARTICLE</span>
+            <span class="research-date">2026-10-23</span>
             <p class="research-title">
-                CO70 QUANTIFYING THE IMPACT OF ADHERENCE TO HEREDITARY CANCER TESTING ON COLORECTAL CANCER BURDEN: A MICROSIMULATION MODEL
+                The Economic Value of Hereditary Cancer Testing: A Systematic Review
             </p>
         </div>
         <div class="col-md-2 d-none d-md-block research-year">
@@ -18,13 +18,32 @@ permalink: /research/
         </div>
         <div class="col">
             <p class="research-authors">
+                Carol Kirshner, Gebra Cuyún Carter, Brandie Heald, Deborah Hartzfeld, Heather Johnson, Jade Xiao, Joyce Kong, Gina Thompson, Feyza Sancar, Mary Linton B. Peters
+            </p>
+            <p class="research-journal">
+                Genetics in Medicine
+            </p>
+            <p class="research-buttons">
+                <a href="https://www.sciencedirect.com/science/article/pii/S1098360026010919">HTML</a>
+            </p>
+        </div>
+    </div>
+    <hr>
+    <div class="row">
+        <div class="col-md-12">
+            <span class="research-type">POSTER</span>
+            <span class="research-date">2026-05-17</span>
+            <p class="research-title">
+                CO70 QUANTIFYING THE IMPACT OF ADHERENCE TO HEREDITARY CANCER TESTING ON COLORECTAL CANCER BURDEN: A MICROSIMULATION MODEL
+            </p>
+            <p class="research-authors">
                 Sumeyye Samur, Jade Xiao, Gebra Cuyún Carter, Brandie Leach, Vahab Vahdat, Jordan J. Karlitz, Swati G. Patel, Mary Linton B. Peters
             </p>
             <p class="research-journal">
                 ISPOR 2026
             </p>
             <p class="research-buttons">
-                <a href="https://www.valueinhealthjournal.com/article/S1098-3015(26)00303-7/abstract">HTML</a>
+                <a href="https://www.valueinhealthjournal.com/article/S1098-3015(26)00303-7/fulltext">HTML</a>
                 <a href="{{ site.baseurl }}/assets/pdf/CO70 QUANTIFYING THE IMPACT OF ADHERENCE TO HEREDITARY CANCER TESTING ON COLORECTAL CANCER BURDEN A MICROSIMULATION MODEL.pdf">PDF</a>
             </p>
         </div>
@@ -44,6 +63,7 @@ permalink: /research/
                 ISPOR 2026
             </p>
             <p class="research-buttons">
+                <a href="https://www.valueinhealthjournal.com/article/S1098-3015(26)01514-7/fulltext">HTML</a>
                 <a href="{{ site.baseurl }}/assets/pdf/HTA9 A MODELING STUDY INVESTIGATING THE POTENTIAL OF MULTI-CANCER EARLY DETECTION SCREENING IN REDUCING CANCER INCIDENCE AND MORTALITY IN HIGH-RISK GROUPS.pdf">PDF</a>
             </p>
         </div>
@@ -63,6 +83,7 @@ permalink: /research/
                 ISPOR 2026
             </p>
             <p class="research-buttons">
+                <a href="https://www.valueinhealthjournal.com/article/S1098-3015(26)01927-3/fulltext">HTML</a>
                 <a href="{{ site.baseurl }}/assets/pdf/PCR16 HEALTH UTILITY SCORES ACROSS MAJOR CANCER TYPES BY STAGE AND TREATMENT PHASE.pdf">PDF</a>
             </p>
         </div>
@@ -126,13 +147,16 @@ permalink: /research/
             <span class="research-type">POSTER</span>
             <span class="research-date">2026-04-13</span>
             <p class="research-title">
-                Suboptimal Adherence to Germline Genetic Testing Guideline Recommendations: Insights from a Microsimulation Model
+                Suboptimal Adherence to Germline Genetic Testing Guidelines: Insights from a Microsimulation Model
             </p>
             <p class="research-authors">
                 Sumeyye Samur, Jade Xiao, Gebra Cuyún Carter, Brandie Leach, Vahab Vahdat, Jordan J. Karlitz, Mary Linton B. Peters, Swati G. Patel
             </p>
             <p class="research-journal">
                 3<sup>rd</sup> Annual Lynch Syndrome Scientific Symposium
+            </p>
+            <p class="research-buttons">
+                <a href="{{ site.baseurl }}/assets/pdf/Suboptimal Adherence to Germline Genetic Testing Guidelines Insights from a Microsimulation Model.pdf">PDF</a>
             </p>
         </div>
     </div>
@@ -241,7 +265,7 @@ permalink: /research/
     <hr>
     <div class="row">
         <div class="col-md-12">
-            <span class="research-type">POSTER</span>
+            <span class="research-type">ABSTRACT</span>
             <span class="research-date">2025-05-30</span>
             <p class="research-title">
                 A decade of progress: Trends in 5-year survival across 17 cancer types.
@@ -556,7 +580,7 @@ permalink: /research/
     <hr>
     <div class="row">
         <div class="col-md-10">
-            <span class="research-type">PREPRINT</span>
+            <span class="research-type">REPORT</span>
             <span class="research-date">2021-08-13</span>
             <p class="research-title">
                 Changing Dynamics of COVID-19 in the U.S. with the Emergence of the Delta Variant: Projections of the COVID-19 Simulator
