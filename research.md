@@ -7,16 +7,37 @@ permalink: /research/
 <div class="container-fluid p-0 research">
     <div class="row">
         <div class="col-md-10">
-            <span class="research-type">ARTICLE</span>
-            <span class="research-date">2026-10-23</span>
+            <span class="research-type">POSTER</span>
+            <span class="research-date">2026-11-02</span>
+            <span class="research-award">RAPID TALK</span>
+            <span class="research-award">PRESIDENTIAL PLENARY</span>
             <p class="research-title">
-                The Economic Value of Hereditary Cancer Testing: A Systematic Review
+                RP-015 The Impact Of Germline Genetic Testing Uptake For Colorectal Cancer Syndromes In Unaffected Populations: A Microsimulation Model
             </p>
         </div>
         <div class="col-md-2 d-none d-md-block research-year">
             2026
         </div>
         <div class="col">
+            <p class="research-authors">
+                Gebra Cuyún Carter, Brandie Heald, Sumeyye Samur, Jade Xiao, Vahab Vahdat, Jordan J. Karlitz, Karen L. White, Mary Linton B. Peters, Swati G. Patel
+            </p>
+            <p class="research-journal">
+                2026 CGA-IGC Annual Meeting
+            </p>
+            <p class="research-buttons">
+                <a href="{{ site.baseurl }}/assets/pdf/RP-015 The Impact Of Germline Genetic Testing Uptake For Colorectal Cancer Syndromes In Unaffected Populations A Microsimulation Model.pdf">PDF</a>
+            </p>
+        </div>
+    </div>
+    <hr>
+    <div class="row">
+        <div class="col-md-12">
+            <span class="research-type">ARTICLE</span>
+            <span class="research-date">2026-10-23</span>
+            <p class="research-title">
+                The economic value of hereditary cancer testing: A systematic review
+            </p>
             <p class="research-authors">
                 Carol Kirshner, Gebra Cuyún Carter, Brandie Heald, Deborah Hartzfeld, Heather Johnson, Jade Xiao, Joyce Kong, Gina Thompson, Feyza Sancar, Mary Linton B. Peters
             </p>
@@ -25,6 +46,8 @@ permalink: /research/
             </p>
             <p class="research-buttons">
                 <a href="https://www.sciencedirect.com/science/article/pii/S1098360026010919">HTML</a>
+                <a href="{{ site.baseurl }}/assets/pdf/The economic value of hereditary cancer testing A systematic review.pdf">PDF</a>
+                <a href="{{ site.baseurl }}/assets/pdf/The economic value of hereditary cancer testing A systematic review (Supplement).zip">SUPP</a>
             </p>
         </div>
     </div>
